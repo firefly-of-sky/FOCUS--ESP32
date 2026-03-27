@@ -1,0 +1,6 @@
+dependencies:
+  idf: ^5.0
+description: ESP32 driver for WS2812 LED
+files: {}
+url: https://github.com/apps-in/esp32-ws2812
+version: 1.0.0
