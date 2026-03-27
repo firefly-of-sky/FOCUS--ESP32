@@ -1,0 +1,21 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 5.5.3
+  inapps/ws2812:
+    component_hash: 9dffeb681b8de36bfae3896d679b70040a9a3c829bcf301ee9fbfc10c01f0c5c
+    dependencies:
+    - name: idf
+      require: private
+      version: ^5.0
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.0
+direct_dependencies:
+- idf
+- inapps/ws2812
+manifest_hash: 9d217444fef4a785cee384fa79e83cf4663ca0704d2694948d01f6ecdc4adb84
+target: esp32s3
+version: 2.0.0
